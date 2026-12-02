@@ -1,0 +1,13 @@
+{
+  "rows": [
+    {
+      "name": "Ada",
+      "amount": 640
+    },
+    {
+      "name": "Ben",
+      "amount": 360
+    }
+  ],
+  "total": 1000
+}
